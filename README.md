@@ -1,16 +1,14 @@
-# React + Vite
+Hospital Management System – Description
+The Hospital Management System is a software application designed to simplify and automate the daily operations of a hospital. It helps manage patient records, doctor information, appointments, medical reports, billing, and other hospital activities efficiently.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The system provides a centralized platform for storing and managing hospital data, reducing paperwork, minimizing manual errors, and improving communication between hospital staff, doctors, and patients.
 
-Currently, two official plugins are available:
+Key Features:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Patient Management: Register patients and maintain their personal and medical records.
+Doctor Management: Manage doctor profiles, specializations, and availability.
+Appointment Scheduling: Book, update, and manage patient appointments.
+Medical Records: Store and access patient diagnoses, prescriptions, and treatment history.
+Reports: Generate reports related to patients, appointments, billing, and hospital activities.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Goal: To provide an efficient, reliable, and user-friendly system that improves hospital administration, saves time, reduces paperwork, and enhances patient care.
